@@ -2,12 +2,12 @@ export const profile = {
   name: "Kodjo Achille Gley",
   handle: "achillegley",
   role: "Full-Stack, AI & Blockchain Engineer",
-  location: "Hanoi, Vietnam",
+  location: "Ho Chi Minh City, Vietnam",
   email: "achillegley@gmail.com",
   phone: "+84 363 354 097",
   tagline:
     "I build production software across three layers most engineers only pick one of: full-stack web, applied AI, and blockchain/Web3.",
-  bio: "Software engineer with a background spanning LLM-based applications, multi-agent systems and computer vision, alongside smart contracts, DeFi and NFT platforms. I run GleySoft, a Web3 development agency, and currently lead AI engineering work at RedEx Consulting. French native, fluent in English, based in Hanoi after years building software across Togo, France and Vietnam.",
+  bio: "Software engineer with a background spanning LLM-based applications, multi-agent systems and computer vision, alongside smart contracts, DeFi and NFT platforms. I run GleySoft, a Web3 development agency, and currently lead AI engineering work at RedEx Consulting. French native, fluent in English, based in Ho Chi Minh City after years building software across Togo, France and Vietnam.",
   links: {
     github: "https://github.com/achillegley",
     linkedin: "https://www.linkedin.com/in/achillegley/",
@@ -79,10 +79,10 @@ export const experience: ExperienceEntry[] = [
     ],
   },
   {
-    role: "Blockchain Developer",
-    org: "Global and Cityzen",
-    period: "Since Mar 2024",
-    location: "Canada (remote)",
+    role: "Freelance Blockchain Developer",
+    org: "Upwork · client: Global and Cityzen",
+    period: "Mar 2024 — Present",
+    location: "Remote",
     bullets: [
       "Upgraded existing projects to integrate DApps, token payments and NFT marketplace features.",
       "Developed and deployed smart contracts for NFT-based digital assets.",
@@ -90,9 +90,9 @@ export const experience: ExperienceEntry[] = [
     ],
   },
   {
-    role: "Python & Blockchain Developer",
+    role: "Software Engineer (Python & Blockchain)",
     org: "VietSoftware International",
-    period: "Since Feb 2023",
+    period: "Feb 2023 — Dec 2025",
     location: "Vietnam",
     bullets: [
       "Led development of VSII Token (ERC-20), integrating Web3 and API interactions.",
@@ -210,7 +210,6 @@ export const earlierWebProjects: WebProject[] = [
     description:
       "A platform connecting students to digital school resources: an exam bank with corrections, matching between tutors and students, and virtual study groups.",
     stack: ["Symfony 4", "Bootstrap", "AJAX", "jQuery"],
-    url: "https://rme-nikio.com",
   },
   {
     name: "Cheque Management",
@@ -230,7 +229,7 @@ export const earlierWebProjects: WebProject[] = [
   },
   {
     name: "Axe-s",
-    period: "Jun 2021 — Present",
+    period: "Jun 2021 — Apr 2022",
     client: "DAABTECH",
     description:
       "Marketplace connecting service providers with customers: price proposals, offer selection, quote simulation, and quote upload/download.",
@@ -243,7 +242,6 @@ export const earlierWebProjects: WebProject[] = [
     description:
       "Virtual marketplace for selling pagnes (wax fabric). Laravel API backend with Doctrine ORM, user-facing views in Next.js, an admin backoffice in Vue.js, deployed on Hostinger.",
     stack: ["Laravel", "Next.js", "Vue.js"],
-    url: "https://avorsime.com/",
   },
   {
     name: "Mobile Money Transfer",
