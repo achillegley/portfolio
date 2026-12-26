@@ -149,6 +149,22 @@ export const flagshipProjects: Project[] = [
     stack: ["React", "TypeScript", "Solidity", "Node.js", "Web3Auth", "SmartAccount", "Redis", "Docker"],
   },
   {
+    name: "mcp-dapp-e2e",
+    tagline: "AI-agent-driven E2E testing for wallet-connected dApps, without MetaMask",
+    description:
+      "Removes the MetaMask extension from dApp testing: test builds use a fake wallet connector backed by a local signer, so Playwright or an AI agent driving a browser through Playwright MCP can log in, sign and send transactions like a human QA tester. Includes a methodology for agent-driven exploratory QA that produces reusable test scripts and a bug log.",
+    stack: ["TypeScript", "Playwright MCP", "wagmi", "viem", "EIP-1193", "Hardhat / Anvil"],
+    links: [{ label: "GitHub", url: "https://github.com/achillegley/mcp-dapp-e2e" }],
+  },
+  {
+    name: "Mini Agent Orchestrator",
+    tagline: "DAG workflow orchestrator with agent routing and fault tolerance",
+    description:
+      "A lightweight workflow orchestrator: DAG-based task execution defined in YAML, agent routing by capability, health and load, and fault-tolerant recovery with retries and a dead letter queue.",
+    stack: ["Python", "FastAPI", "Celery", "Redis"],
+    links: [{ label: "GitHub", url: "https://github.com/achillegley/mini_agent_orchestrator" }],
+  },
+  {
     name: "VSII Token",
     tagline: "ERC-20 utility token as a Web2-integrable payment gate",
     description:
